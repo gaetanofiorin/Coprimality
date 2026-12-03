@@ -1,0 +1,116 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/tabular-data-package.json",
+  "profile": "tabular-data-package",
+  "name": "coprimality-rhythmic-corpus",
+  "title": "Corpus of Syncopated and Contrametric Rhythmic Surfaces",
+  "description": "Seventy-three rhythmic entries (69 cross-cultural attestations, 2 constructed controls, and 2 Malian jembe onset-frequency profiles) reducing to 57 distinct rhythmic surfaces.",
+  "contributors": [
+    {
+      "title": "Gaetano Fiorin",
+      "role": "author",
+      "organization": "University of Trieste",
+      "path": "https://orcid.org/0000-0002-7442-8208"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "corpus",
+      "path": "corpus.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "surface",
+            "type": "string",
+            "description": "Canonical name of the rhythmic surface (57 distinct values across 73 rows).",
+            "constraints": {
+              "required": true,
+              "minLength": 1
+            }
+          },
+          {
+            "name": "intervals",
+            "type": "string",
+            "description": "Space-separated cyclic sequence of inter-onset intervals in the surface's coarsest base unit, reduced by canonical().",
+            "constraints": {
+              "required": true,
+              "pattern": "^[1-9][0-9]*( [1-9][0-9]*)*$"
+            }
+          },
+          {
+            "name": "cycle",
+            "type": "integer",
+            "description": "Length of the canonical cycle in base units (equal to the sum of intervals).",
+            "constraints": {
+              "required": true,
+              "minimum": 1
+            }
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Nature of the entry: a cross-cultural transcription, a constructed control, or an empirical onset-frequency peak profile.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "constructed",
+                "attestation",
+                "frequency profile"
+              ]
+            }
+          },
+          {
+            "name": "tradition",
+            "type": "string",
+            "description": "Musical repertoire or cultural tradition associated with the attestation.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "constructed",
+                "Pygmy BaYaka",
+                "Bushmen San",
+                "Ragtime half-bar",
+                "Afro-Cuban",
+                "Ragtime",
+                "American dance",
+                "W-African bell",
+                "Pygmy Mbuti",
+                "Central African (C&T)",
+                "Malian jembe"
+              ]
+            }
+          },
+          {
+            "name": "source_name",
+            "type": "string",
+            "description": "Identifier or name assigned to the pattern in its source collection.",
+            "constraints": {
+              "required": true,
+              "minLength": 1
+            }
+          },
+          {
+            "name": "notated_pattern",
+            "type": "string",
+            "description": "Binary pulse-grid notation ('1' = onset, '0' = rest) from the source collection, beginning on an onset. Empty for the two Malian frequency profiles.",
+            "constraints": {
+              "required": false,
+              "pattern": "^1[01]*$"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

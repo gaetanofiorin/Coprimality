@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Coprimality Rhythmic Corpus Schema",
+  "description": "JSON Schema for rows of corpus.csv in 'Coprimality and the Bootstrapping of Metre from Syncopated and Contrametric Rhythms'.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "surface",
+      "intervals",
+      "cycle",
+      "kind",
+      "tradition",
+      "source_name",
+      "notated_pattern"
+    ],
+    "properties": {
+      "surface": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Canonical name of the rhythmic surface."
+      },
+      "intervals": {
+        "type": "string",
+        "pattern": "^[1-9][0-9]*( [1-9][0-9]*)*$",
+        "description": "Space-separated cyclic sequence of canonical inter-onset intervals."
+      },
+      "cycle": {
+        "type": "integer",
+        "minimum": 1,
+        "description": "Cycle length in base units (sum of intervals)."
+      },
+      "kind": {
+        "type": "string",
+        "enum": [
+          "constructed",
+          "attestation",
+          "frequency profile"
+        ],
+        "description": "Category of the corpus entry."
+      },
+      "tradition": {
+        "type": "string",
+        "enum": [
+          "constructed",
+          "Pygmy BaYaka",
+          "Bushmen San",
+          "Ragtime half-bar",
+          "Afro-Cuban",
+          "Ragtime",
+          "American dance",
+          "W-African bell",
+          "Pygmy Mbuti",
+          "Central African (C&T)",
+          "Malian jembe"
+        ],
+        "description": "Musical tradition or source repertoire."
+      },
+      "source_name": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Original name or identifier in the source collection."
+      },
+      "notated_pattern": {
+        "type": ["string", "null"],
+        "pattern": "^(1[01]*)?$",
+        "description": "Binary pulse notation starting on an onset, or null/empty when unattested as a transcription."
+      }
+    }
+  }
+}

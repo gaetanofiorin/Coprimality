@@ -1,0 +1,74 @@
+surface,intervals,cycle,kind,tradition,source_name,notated_pattern
+Isochronous,1,1,constructed,constructed,Isochronous,11111111
+Isochronous,1,1,constructed,constructed,Isochronous 12,111111111111
+Isochronous,1,1,attestation,Pygmy BaYaka,3 BaYaka 222222,101010101010
+Isochronous,1,1,attestation,Bushmen San,20 San 222222,101010101010
+Isochronous,1,1,attestation,Ragtime half-bar,T2,10001000
+Isochronous,1,1,attestation,Ragtime half-bar,T4,10101010
+Tresillo,3 3 2,8,attestation,Afro-Cuban,Tresillo,10010010
+Tresillo,3 3 2,8,attestation,Bushmen San,28 San 664,1000001000001000
+Tresillo,3 3 2,8,attestation,Bushmen San,31 San 332,10010010
+Cinquillo,2 1 2 1 2,8,attestation,Afro-Cuban,Cinquillo,10110110
+Cinquillo,2 1 2 1 2,8,attestation,Afro-Cuban,Shiko,1000101000101000
+Cinquillo,2 1 2 1 2,8,attestation,Ragtime,K5,10110110
+Charleston,3 5,8,attestation,American dance,Charleston,10010000
+Habanera,3 1 2 2,8,attestation,Afro-Cuban,Habanera,10011010
+Son clave,3 3 4 2 4,16,attestation,Afro-Cuban,Son clave,1001001000101000
+Son clave,3 3 4 2 4,16,attestation,Pygmy BaYaka,17 BaYaka Q16 son,1001001000101000
+Rumba,3 4 3 2 4,16,attestation,Afro-Cuban,Rumba,1001000100101000
+Bossa nova,3 3 4 3 3,16,attestation,Afro-Cuban,Bossa nova,1001001000100100
+Soukous,3 3 4 1 5,16,attestation,Afro-Cuban,Soukous,1001001000110000
+Gahu,3 3 4 4 2,16,attestation,Afro-Cuban,Gahu,1001001000100010
+Soli,2 2 2 2 1 2 1,12,attestation,W-African bell,Soli,101010101101
+Tambu,2 2 2 1 2 2 1,12,attestation,W-African bell,Tambu,101010110101
+Tambu,2 2 2 1 2 2 1,12,attestation,Pygmy BaYaka,1 BaYaka 2221221,101010110101
+Bembé,2 2 1 2 2 2 1,12,attestation,W-African bell,Bembé,101011010101
+Bembé,2 2 1 2 2 2 1,12,attestation,Pygmy BaYaka,2 BaYaka 2212221,101011010101
+Bembé-2,1 2 2 1 2 2 2,12,attestation,W-African bell,Bembé-2,110101101010
+Yoruba,2 2 1 2 2 1 2,12,attestation,W-African bell,Yoruba,101011010110
+Tonada,2 1 2 1 2 2 2,12,attestation,W-African bell,Tonada,101101101010
+Asaadua,2 2 2 1 2 1 2,12,attestation,W-African bell,Asaadua,101010110110
+Sorsonet,1 1 2 2 2 2 2,12,attestation,W-African bell,Sorsonet,111010101010
+Bemba,2 1 2 2 2 1 2,12,attestation,W-African bell,Bemba,101101010110
+Ashanti,2 1 2 2 1 2 2,12,attestation,W-African bell,Ashanti,101101011010
+Bondo,1 2 2 2 1 2 2,12,attestation,W-African bell,Bondo,110101011010
+4 BaYaka T24,2 2 2 2 3 2 2 2 2 2 3,24,attestation,Pygmy BaYaka,4 BaYaka T24,101010101001010101010100
+5 BaYaka T24,2 2 3 2 2 1 2 2 3 2 1 2,24,attestation,Pygmy BaYaka,5 BaYaka T24,101010010101101010010110
+6 BaYaka 22323 (fume-fume),2 2 3 2 3,12,attestation,Pygmy BaYaka,6 BaYaka 22323,101010010100
+7 BaYaka 23223,2 3 2 2 3,12,attestation,Pygmy BaYaka,7 BaYaka 23223,101001010100
+8 BaYaka 222123,2 2 2 1 2 3,12,attestation,Pygmy BaYaka,8 BaYaka 222123,101010110100
+9 BaYaka 222213,2 2 2 2 1 3,12,attestation,Pygmy BaYaka,9 BaYaka 222213,101010101100
+10 BaYaka T24,2 2 2 2 1 2 2 2 2 2 2 1 2,24,attestation,Pygmy BaYaka,10 BaYaka T24,101010101101010101010110
+11 BaYaka T24,2 2 2 2 2 1 2 2 2 2 2 1 2,24,attestation,Pygmy BaYaka,11 BaYaka T24,101010101011010101010110
+12 BaYaka T24,2 2 2 2 2 1 2 2 2 2 2 2 1,24,attestation,Pygmy BaYaka,12 BaYaka T24,101010101011010101010101
+13 BaYaka T24,2 2 2 2 2 2 1 2 2 2 2 1 2,24,attestation,Pygmy BaYaka,13 BaYaka T24,101010101010110101010110
+14 BaYaka T24,2 2 2 1 2 2 2 1 2 2 2 2 2,24,attestation,Pygmy BaYaka,14 BaYaka T24,101010110101011010101010
+16 BaYaka Q16,3 3 1 3 2 4,16,attestation,Pygmy BaYaka,16 BaYaka Q16,1001001100101000
+19 BaYaka Q32,3 3 2 1 3 3 3 2 1 3 3 3 2,32,attestation,Pygmy BaYaka,19 BaYaka Q32,10010010110010010010110010010010
+15 Mbuti 24424,1 2 2 1 2,8,attestation,Pygmy Mbuti,15 Mbuti 24424,1010001000101000
+15 Mbuti 24424,1 2 2 1 2,8,attestation,Bushmen San,26 San 24424,1010001000101000
+15 Mbuti 24424,1 2 2 1 2,8,attestation,Ragtime,K9,11010110
+18 Mbuti 6424,3 2 1 2,8,attestation,Pygmy Mbuti,18 Mbuti 6424,1000001000101000
+21 San 24222,1 2 1 1 1,6,attestation,Bushmen San,21 San 24222,101000101010
+22 San 234,2 3 4,9,attestation,Bushmen San,22 San 234,101001000
+23 San 243,2 4 3,9,attestation,Bushmen San,23 San 243,101000100
+24 San 2223,2 2 2 3,9,attestation,Bushmen San,24 San 2223,101010100
+25 San 3324,3 3 2 4,12,attestation,Bushmen San,25 San 3324,100100101000
+27 San 2428,1 2 1 4,8,attestation,Bushmen San,27 San 2428,1010001010000000
+29 San 448,1 1 2,4,attestation,Bushmen San,29 San 448,1000100010000000
+29 San 448,1 1 2,4,attestation,Ragtime half-bar,T9,10101000
+30 San 4646,2 3,5,attestation,Bushmen San,30 San 4646,10001000001000100000
+K1,1 1 1 2 1 2,8,attestation,Ragtime,K1,11110110
+K2,1 1 1 2 1 1 1,8,attestation,Ragtime,K2,11110111
+K3 aug121,1 2 1,4,attestation,Ragtime,K3 aug121,10100010
+K3 aug121,1 2 1,4,attestation,Ragtime half-bar,T1 121,10100010
+K4,2 1 2 1 1 1,8,attestation,Ragtime,K4,10110111
+K6,1 2 1 2 2,8,attestation,Ragtime,K6,11011010
+K7,1 2 2 1 1 1,8,attestation,Ragtime,K7,11010111
+K8,1 1 1 5,8,attestation,Ragtime,K8,11110000
+T5,2 1 1,4,attestation,Ragtime half-bar,T5,10001010
+T6,1 3,4,attestation,Ragtime half-bar,T6,10100000
+CT Gbaya/Ngbaka 3223222,3 2 2 3 2 2 2,16,attestation,Central African (C&T),CT Gbaya/Ngbaka 3223222,1001010100101010
+CT Aka mokongo 333233232,3 3 3 2 3 3 2 3 2,24,attestation,Central African (C&T),CT Aka mokongo 333233232,100100100101001001010010
+Manjanin/Woloso peaks,2 3 3 4,12,frequency profile,Malian jembe,Manjanin/Woloso peaks,
+Maraka peaks,2 4 3 2 1,12,frequency profile,Malian jembe,Maraka peaks,
