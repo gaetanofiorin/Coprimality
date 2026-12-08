@@ -12,7 +12,7 @@ Reference implementation, rhythmic corpus, and schema specifications accompanyin
 
 ## Overview
 
-Most computational models of metre induction infer beat structure from onset frequency and accent distribution, treating syncopation and contrametricity *a posteriori* as deviations or costs against an established metric grid. This project takes the opposite view: **interval asymmetry in syncopated and contrametric rhythms is an *a priori* source of metric structure**.
+This project presents a procedure that maps a repeating rhythmic surface, and nothing else, onto a metre, a cycle divided into pulses and organised into levels, by reading proportion between pairs of consecutive inter-onset intervals. 
 
 Given only a sequence of onset timestamps—with no prior cycle length, metrical template, accent, or onset frequency—the parser anchors at the first onset and executes four steps:
 
